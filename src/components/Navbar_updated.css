@@ -1,0 +1,98 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* NAVBAR */
+.navbar {
+  height: 80px;
+  background:#F8DED7;
+  display: flex;
+}
+
+/* CONTAINER */
+.nav-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.nav-brand {
+  display: flex;
+  align-items: center;
+}
+
+.nav-logo-text {
+  height: 44px;
+  padding: 0 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #F6EFE8;
+
+  color: #000;
+
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  border-radius: 6px;
+}
+
+/* MENU */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+
+  margin: 0;
+  padding: 0;
+}
+
+/* LINKS — SAME HEIGHT FOR ALL */
+.nav-link,
+.profile-link {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  text-decoration: none;
+  color: pink;
+  font-size: 1rem;
+}
+
+/* ICONS */
+.nav-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* HOVER */
+.nav-link:hover,
+.profile-link:hover {
+  color: #ffcc80;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav-logo-text {
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
+  .nav-link,
+  .profile-link {
+    height: 40px;
+  }
+}

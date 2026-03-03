@@ -1,0 +1,1939 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://localhost:5174/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="./honore-project_files/client"></script>
+
+    
+    <link rel="icon" type="image/svg+xml" href="http://localhost:5174/vite.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>honore-project</title>
+  <style type="text/css" data-vite-dev-id="C:/BreadHUB/honore-project/src/components/Navbar.css">/* NAVBAR BASE */
+.navbar {
+  background-color: #fdf5e6;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  overflow: visible;
+}
+
+
+/* NAV CONTAINER */
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* BRAND (TEXT ONLY) */
+.nav-brand {
+  display: flex;
+  align-items: center;
+}
+
+/* STYLISH BAKEHUB TEXT */
+.nav-logo-text {
+  color: black;
+  font-weight: bold;
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+  margin: 0;
+  text-transform: uppercase;
+  font-family: 'Arial Black', 'Arial Bold', sans-serif;
+  background-color: #fff;
+  padding: 5px 12px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* MENU */
+.nav-menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 2rem;
+}
+
+/* LINKS */
+.nav-link {
+  color: orange;
+  text-decoration: none;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: color 0.3s ease;
+  height: 40px;
+  padding: 0 0.5rem;
+}
+
+.nav-link:hover {
+  color: #ffcc80;
+}
+
+/* PROFILE DROPDOWN */
+.profile-dropdown {
+  position: relative;
+}
+
+/* PROFILE LINK (inherits nav-link styles) */
+.profile-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0;
+  background: none;
+  border: none;
+  color: orange;
+  text-decoration: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.profile-link:hover {
+  color: #ffcc80;
+  background: none;
+}
+
+.profile-image-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #333;
+  border-radius: 50%;
+  padding: 0.25rem;
+}
+
+.profile-icon-img {
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #333;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  min-width: 200px;
+  z-index: 1000;
+  list-style: none;
+  margin: 0.5rem 0 0 0;
+  padding: 0.5rem 0;
+  border: 1px solid #444;
+}
+
+.profile-dropdown-menu li {
+  margin: 0;
+  padding: 0;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.75rem 1.25rem;
+  color: orange;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #444;
+  color: #ffcc80;
+  padding-left: 1.5rem;
+}
+
+.logout-button {
+  background: none;
+  border: none;
+  color: orange;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  padding: 0.75rem 1.25rem;
+  width: 100%;
+  text-align: left;
+}
+
+.logout-button:hover {
+  background-color: #444;
+  color: #ffcc80;
+  padding-left: 1.5rem;
+}
+
+/* ICONS INSIDE LINKS */
+.nav-icon {
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+/* CART ITEM */
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    padding: 2px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    gap: 15px;
+}
+
+.cart-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: orange;
+  padding: 0 0.5rem;
+  background: none;
+  border: none;
+  transform: translateY(-4px);    /* Move cart up slightly more */
+}
+
+.cart-icon {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Removed fixed width and height - no box styling */
+  /* Removed border-radius: 50% - no circular box */
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  transform: translateY(-2px);    /* Additional upward adjustment */
+}
+
+.cart-count {
+  background: #fdf5e6;
+  color: #333;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: bold;
+  position: absolute;
+  top: -12px;                     /* Adjusted for the moved cart link */
+  right: -8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .nav-menu {
+    gap: 1.5rem;
+  }
+
+  .nav-logo-text {
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+  }
+
+  .nav-honore {
+    font-size: 1.5rem;
+  }
+
+  .cart-icon {
+    font-size: 1rem;
+    /* width: 25px;
+    height: 25px; */
+  }
+  
+  .cart-count {
+    width: 18px;
+    height: 18px;
+    font-size: 0.7rem;
+    top: -8px;                      /* Adjusted for mobile view */
+    right: -6px;
+  }
+  
+  .profile-link {
+    gap: 0.5rem;
+  }
+  
+  .profile-image-wrapper {
+    padding: 0.2rem;
+  }
+  
+  .profile-icon-img {
+    height: 25px;
+    width: 25px;
+  }
+  
+  .profile-dropdown-menu {
+    min-width: 180px;
+    right: 0;
+    left: auto;
+  }
+}</style><style type="text/css" data-vite-dev-id="C:/BreadHUB/honore-project/src/components/Footer.css">.footer {
+  background: #1c1c1c;
+  color: #bdbdbd;
+  font-size: 13px;
+  padding-top: 50px;
+}
+
+/* TOP */
+.footer-top {
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+  padding: 0 20px 40px;
+}
+
+.footer-column h5 {
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.footer-column a {
+  display: block;
+  color: #bdbdbd;
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+
+.footer-column a:hover {
+  color: #f0c14b;
+}
+
+.footer-column p {
+  line-height: 1.6;
+  color: #bdbdbd;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-actions span {
+  margin-right: 20px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.footer-actions span:hover {
+  color: #f0c14b;
+}
+
+.footer-copy {
+  color: #aaa;
+}
+
+.footer-payments img {
+  height: 20px;
+  margin-left: 10px;
+  background: #fff;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-top {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/BreadHUB/honore-project/src/pages/Home.css">/* ================= HOME BASE ================= */
+
+
+.home {
+  font-family: "Segoe UI", sans-serif;
+  overflow-x: hidden;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+  position: relative;
+  height: 500px;
+  width: 100%;
+  overflow: hidden;
+  background: #3f3c78; /* fallback */
+}
+
+/* SINGLE HERO IMAGE CONTAINER */
+.hero-image-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-single-image {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: center;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  -ms-interpolation-mode: bicubic;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.hero-single-image.fade-in {
+  opacity: 1;
+}
+
+.hero-single-image.fade-out {
+  opacity: 0.7;
+}
+
+/* OVERLAY */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
+}
+
+/* CONTENT */
+.hero-content {
+  width: 100%;
+}
+
+.hero-text {
+  max-width: 600px;
+  color: #fff;
+}
+
+.hero-text h1 {
+  font-size: 72px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* TAGS */
+.hero-tags {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-tags span {
+  background: #c49b63;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  color: #000;
+}
+
+/* ANIMATED TEXT */
+.hero-animated-text {
+  margin: 20px 0;
+  height: 40px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.animated-item {
+  position: absolute;
+  opacity: 0;
+  animation: slideInCenter 8s infinite;
+  font-size: 24px;
+  font-weight: bold;
+  color: #c49b63;
+  text-transform: uppercase;
+}
+
+.animated-item:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.animated-item:nth-child(2) {
+  animation-delay: 2s;
+}
+
+.animated-item:nth-child(3) {
+  animation-delay: 4s;
+}
+
+.animated-item:nth-child(4) {
+  animation-delay: 6s;
+}
+
+@keyframes slideInCenter {
+  0%, 100% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  5%, 15% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  20%, 100% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+}
+
+/* FADE ANIMATION */
+@keyframes imageFade {
+  0% {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ================= PRODUCTS ================= */
+.products {
+  padding: 50px 80px;
+}
+
+.products h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 32px;
+}
+
+/* ================= CATEGORY FILTER ================= */
+.category-filter-section {
+  padding: 50px 80px;
+  text-align: center;
+}
+
+.category-filter-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 32px;
+}
+
+.category-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.category-box {
+  background: #f5f5f5;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.category-box:hover {
+  background: #e0e0e0;
+}
+
+.category-box.active {
+  background: #c49b63;
+  color: white;
+}
+
+/* ================= SEARCH BAR ================= */
+.products-topbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 30px;
+  padding-right: 150px;
+}
+
+.search-bar input {
+  padding: 12px 20px;
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  font-size: 16px;
+}
+
+/* ================= PRODUCT GRID ================= */
+.product-grid-container {
+  display: flex;
+  justify-content: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* ================= PRODUCT CARD ================= */
+.product-card {
+  text-align: center;
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 4px;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  -ms-interpolation-mode: bicubic;
+}
+
+/* ================= PRODUCT DETAILS ================= */
+.product-details {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.product-details h5 {
+  font-size: 14px;
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.product-description {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.product-details-full {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  background-color: #fafafa;
+}
+
+.product-details-full h5 {
+  font-size: 14px;
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.product-details-full .product-description {
+  font-size: 12px;
+  color: #666;
+  margin: 5px 0;
+  line-height: 1.4;
+}
+
+/* ================= LOGIN TO CARD BUTTON ================= */
+.login-to-card-btn {
+  background: #c49b63;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.login-to-card-btn:hover {
+  background: #a88552;
+}
+
+/* ================= CART CONTROLS ================= */
+.cart-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.increment-btn, .decrement-btn {
+  background: #c49b63;
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+}
+
+.increment-btn:hover, .decrement-btn:hover {
+  background: #a88552;
+}
+
+.decrement-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.cart-count-display {
+  min-width: 30px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 16px;
+  color: #333;
+}
+
+/* ================= NO RESULTS ================= */
+.no-results {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px;
+}
+
+.no-results h3 {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.no-results p {
+  color: #999;
+}
+
+/* ================= TESTIMONIAL ================= */
+.testimonial {
+  background: #f5f5f5;
+  padding: 60px 80px;
+  text-align: center;
+}
+
+.testimonial-box {
+  max-width: 700px;
+  margin: auto;
+}
+
+.testimonial-box img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  -ms-interpolation-mode: bicubic;
+}
+
+.testimonial-box p {
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.testimonial-box h4 {
+  color: #333;
+  font-weight: 600;
+}
+
+/* ================= IMAGE INDICATORS ================= */
+.image-indicators {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 3;
+}
+
+.indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.indicator.active {
+  background-color: #c49b63;
+  transform: scale(1.2);
+}
+
+.indicator:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .hero {
+    height: 350px;
+  }
+
+  .hero-overlay {
+    padding: 40px 20px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: 56px;
+    letter-spacing: 2px;
+  }
+
+
+  @keyframes imageFade {
+    0% {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    33% {
+      opacity: 1;
+      transform: scale(1.02);
+    }
+    66% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    100% {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+  }
+
+  .image-indicators {
+    position: relative;
+    top: 0;
+  }
+
+  .category-filter-section {
+    padding: 30px 20px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+  }
+
+  .testimonial {
+    padding: 40px 20px;
+  }
+  
+  .products-topbar {
+    padding-right: 0;
+    justify-content: center;
+  }
+}</style><style type="text/css" data-vite-dev-id="C:/BreadHUB/honore-project/src/pages/About.css">.about-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f7f7f7;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Banner */
+.about-banner {
+  background: url("https://images.unsplash.com/photo-1608198093002-ad4e005484ec")
+    center/cover no-repeat;
+  padding: 80px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.about-banner h1 {
+  font-size: 36px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.about-banner p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Content */
+.about-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 0 20px;
+  flex: 1;
+}
+
+.about-card {
+  display: flex;
+  gap: 20px;
+  background: #fff;
+  margin-bottom: 30px;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.about-card img {
+  width: 200px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.about-card h3 {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.about-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Footer Styles */
+.about-footer {
+  background-color: #f5f5f5;
+  padding: 2rem;
+  border-top: 1px solid #ddd;
+  margin-top: auto;
+  width: 100%;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  max-width: 1200px;
+  margin: 0 auto 2rem auto;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-column h3 {
+  margin: 0 0 1rem 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: 0.5rem;
+  color: #666;
+}
+
+.footer-contact {
+  border-top: 1px solid #ddd;
+  padding-top: 1rem;
+  margin-bottom: 1rem;
+  max-width: 1200px;
+  margin: 0 auto 1rem auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.footer-contact h3 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.footer-contact p {
+  margin: 0.3rem 0;
+  color: #666;
+}
+
+.footer-social {
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-card {
+    flex-direction: column;
+  }
+
+  .about-card img {
+    width: 100%;
+    height: 180px;
+  }
+  
+  .footer-links {
+    flex-direction: column;
+  }
+}</style><style type="text/css" data-vite-dev-id="C:/BreadHUB/honore-project/src/pages/Contact.css">
+/* ===== PAGE ===== */
+.contact-page {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== BANNER (NO IMAGE) ===== */
+.contact-banner {
+  background-image: none !important;
+  background-color: #f6f6f6;
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.contact-banner h1 {
+  font-size: 36px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.contact-banner p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* ===== CONTAINER ===== */
+.contact-container {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 30px;
+}
+
+/* ===== LEFT ===== */
+.contact-left {
+  flex: 1.2;
+}
+
+/* ===== INFO BOXES ===== */
+.contact-info-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.contact-box {
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 8px;
+  flex: 1;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.contact-box h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* ===== FORM ===== */
+.contact-form {
+  background: #fafafa;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.contact-form h3 {
+  margin-bottom: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.send-btn {
+  background-color: #ff6f00;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.reset-btn {
+  background-color: #ddd;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ===== RIGHT (MAP) ===== */
+.contact-right {
+  flex: 1;
+  min-height: 350px;
+}
+
+.contact-right iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  border: 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+  }
+
+  .contact-info-row {
+    flex-direction: column;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/BreadHUB/honore-project/src/pages/Login.css">.login-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-header {
+  background-color: #333;
+  color: white;
+  padding: 1rem 2rem;
+}
+
+.login-header h1 {
+  margin: 0;
+}
+
+.login-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.login-form-section {
+  max-width: 400px;
+  margin: 0 auto 2rem;
+  width: 100%;
+}
+
+.login-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.error-message {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 0.75rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  border: 1px solid #ffcdd2;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.login-btn {
+  background-color: #FF6F00;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.login-btn:hover:not(:disabled) {
+  background-color: #E65100;
+}
+
+.login-btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.login-options {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.login-options a {
+  color: #FF6F00;
+  text-decoration: none;
+}
+
+.login-options a:hover {
+  text-decoration: underline;
+}
+
+.payment-clients-section {
+  text-align: center;
+  margin: 2rem 0;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.payment-clients-section h2 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+.payment-icons {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.payment-client {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.payment-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #FF6F00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.payment-icon.phonepe {
+  background: linear-gradient(135deg, #614385, #516395);
+}
+
+.phonepe-symbol {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.payment-client span {
+  color: #333;
+  font-weight: 500;
+}
+
+.login-footer {
+  background-color: #f5f5f5;
+  padding: 2rem;
+  border-top: 1px solid #ddd;
+  margin-top: auto;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-column h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-column a {
+  color: #666;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  color: #FF6F00;
+  text-decoration: underline;
+}
+
+.footer-contact {
+  border-top: 1px solid #ddd;
+  padding-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.footer-social {
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+}</style><style type="text/css" data-vite-dev-id="C:/BreadHUB/honore-project/src/pages/Auth.css">.auth-container {
+  margin-top: 140px;
+  width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 30px;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+.auth-container h2 {
+  margin-bottom: 20px;
+}
+
+.auth-container input,
+.auth-container select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid black;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background: #ff5722;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.auth-link {
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+  color: #444;
+  text-decoration: none;
+}
+
+.auth-link:hover {
+  color: orange;
+}
+
+.toggle {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.toggle button {
+  flex: 1;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.checkbox {
+  font-size: 14px;
+  margin: 10px 0;
+}
+</style><style type="text/css" data-vite-dev-id="C:/BreadHUB/honore-project/src/pages/Cart.css">
+/* =========================
+   CART PAGE ALIGNMENT FIX
+   ========================= */
+
+.cart-page {
+  width: 100%;
+  padding-top: 1.25rem;           /* Fine-tuned alignment with navbar */
+  padding-bottom: 40px;
+  box-sizing: border-box;
+}
+
+/* 🔥 EXACT SAME AS NAVBAR CONTAINER */
+.cart-container {
+  max-width: 1200px;              /* SAME as navbar */
+  margin: 0 auto;
+  padding: 0 1rem;                /* SAME as navbar container */
+  box-sizing: border-box;
+}
+
+/* =========================
+   TITLE
+   ========================= */
+
+.cart-page h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+  text-align: center;
+}
+
+/* =========================
+   CART CONTENT
+   ========================= */
+
+.cart-content {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* =========================
+   CART ITEMS
+   ========================= */
+
+.cart-items {
+  flex: 1;
+  padding:2px;
+}
+
+/* =========================
+   SUMMARY
+   ========================= */
+
+.cart-summary {
+  width: 300px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+  .cart-content {
+    flex-direction: column;
+  }
+
+  .cart-summary {
+    width: 100%;
+  }
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.empty-cart p {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: #c49b63;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #a88552;
+}
+
+.cart-content {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.cart-items {
+  flex: 1;
+  min-width: 300px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  gap: 15px;
+}
+
+.cart-item-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.cart-item-details {
+  flex: 1;
+}
+
+.cart-item-details h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.cart-item-description {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 5px 0;
+  line-height: 1.4;
+}
+
+.cart-item-price {
+  font-weight: bold;
+  color: #c49b63;
+  margin: 5px 0;
+}
+
+.cart-item-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.quantity-btn {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.quantity-btn:hover {
+  background: #f5f5f5;
+}
+
+.quantity {
+  font-weight: bold;
+  min-width: 30px;
+  text-align: center;
+}
+
+.remove-btn {
+  background: #ff4757;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.remove-btn:hover {
+  background: #ff3742;
+}
+
+.cart-item-subtotal {
+  font-weight: bold;
+  color: #333;
+  min-width: 100px;
+  text-align: right;
+}
+
+.cart-summary {
+  width: 300px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  align-self: flex-start;
+}
+
+.cart-summary h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .cart-content {
+    flex-direction: column;
+  }
+  
+  .cart-summary {
+    width: 100%;
+  }
+  
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .cart-item-subtotal {
+    align-self: flex-end;
+    margin-top: 10px;
+  }
+}</style><style type="text/css" data-vite-dev-id="C:/BreadHUB/honore-project/src/pages/Profile.css">.profile-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 2rem 1rem;
+}
+
+.profile-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.profile-container h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.profile-field label {
+  font-weight: 600;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.profile-field input,
+.profile-field textarea {
+  padding: 0.8rem 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.profile-field input:focus,
+.profile-field textarea:focus {
+  outline: none;
+  border-color: #6b8cff;
+}
+
+.profile-field input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.save-btn, .home-btn {
+  flex: 1;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.save-btn {
+  background: #4caf50;
+  color: white;
+}
+
+.save-btn:hover {
+  background: #45a049;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+}
+
+.home-btn {
+  background: #6b8cff;
+  color: white;
+}
+
+.home-btn:hover {
+  background: #5a7cff;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(107, 140, 255, 0.3);
+}
+
+@media (max-width: 768px) {
+  .profile-container {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+  
+  .profile-container h1 {
+    font-size: 2rem;
+  }
+  
+  .profile-actions {
+    flex-direction: column;
+  }
+}</style><style type="text/css" data-vite-dev-id="C:/BreadHUB/honore-project/src/index.css">:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FULL SCREEN BASE */
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+/* BODY – FIXED FOR FULL SCREEN */
+body {
+  min-width: 100%;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* REACT ROOT */
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* LINKS */
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #535bf2;
+}
+
+/* HEADINGS */
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+/* BUTTONS */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+button:hover {
+  border-color: #646cff;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* LIGHT MODE */
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+
+  a:hover {
+    color: #747bff;
+  }
+
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+
+</style></head>
+  <body>
+    <div id="root"><div class="app-wrapper"><nav class="navbar"><div class="nav-container"><div class="nav-brand"><h1 class="nav-logo-text">BakeHub</h1></div><ul class="nav-menu"><li class="nav-item"><a href="http://localhost:5174/" class="nav-link"><img alt="Home" class="nav-icon" src="./honore-project_files/bread-home.jpg">Home</a></li><li class="nav-item"><a href="http://localhost:5174/about" class="nav-link"><img alt="About" class="nav-icon" src="./honore-project_files/bread-about.png">About</a></li><li class="nav-item"><a href="http://localhost:5174/contact" class="nav-link"><img alt="Contact" class="nav-icon" src="./honore-project_files/bread-contact.png">Contact</a></li><li class="nav-item cart-item"><a href="http://localhost:5174/cart" class="nav-link cart-link"><span class="cart-icon">🛒</span></a></li><li class="nav-item"><a href="http://localhost:5174/login" class="nav-link"><img alt="Login" class="nav-icon" src="./honore-project_files/bread-login.png">Login</a></li></ul></div></nav><div class="home"><section class="hero"><div class="hero-image-container"><img alt="BakeHub Product 2" class="hero-single-image fade-in" src="http://localhost:5174/src/assets/cake1.png"></div><div class="hero-overlay"><div class="hero-content"><div class="hero-text"><div class="hero-tags"></div></div></div></div></section><section class="category-filter-section"><div class="container"><h2>Our Products</h2><div class="category-boxes"><div class="category-box active"><span>All</span></div><div class="category-box "><span>Sourdough</span></div><div class="category-box "><span>Buns</span></div><div class="category-box "><span>Sweet</span></div><div class="category-box "><span>French</span></div><div class="category-box "><span>Healthy</span></div><div class="category-box "><span>Pastry</span></div><div class="category-box "><span>Rolls</span></div><div class="category-box "><span>Cakes</span></div></div><div class="products-topbar"><div class="search-bar"><input placeholder="Search products..." type="text" value="" fdprocessedid="otk07"></div></div><div class="product-grid-container"><div class="product-grid"><div class="product-card"><img alt="Artisan Sourdough" src="./honore-project_files/breadImage1.jpg" style="cursor: pointer;"><div class="product-category">Sourdough</div><h4>Artisan Sourdough</h4><p class="product-price">₹ 250.00</p><button class="login-to-card-btn" fdprocessedid="wyhcir">Login to Cart</button></div><div class="product-card"><img alt="Whole Wheat Loaf" src="./honore-project_files/bread-home.jpg" style="cursor: pointer;"><div class="product-category">Healthy</div><h4>Whole Wheat Loaf</h4><p class="product-price">₹ 180.00</p><button class="login-to-card-btn" fdprocessedid="yqgys">Login to Cart</button></div><div class="product-card"><img alt="French Baguette" src="./honore-project_files/bread-about.png" style="cursor: pointer;"><div class="product-category">French</div><h4>French Baguette</h4><p class="product-price">₹ 120.00</p><button class="login-to-card-btn" fdprocessedid="rij5k">Login to Cart</button></div><div class="product-card"><img alt="Cinnamon Roll" src="./honore-project_files/bread-contact.png" style="cursor: pointer;"><div class="product-category">Sweet</div><h4>Cinnamon Roll</h4><p class="product-price">₹ 150.00</p><button class="login-to-card-btn" fdprocessedid="1xiot">Login to Cart</button></div><div class="product-card"><img alt="Chocolate Croissant" src="./honore-project_files/bread-login.png" style="cursor: pointer;"><div class="product-category">Pastry</div><h4>Chocolate Croissant</h4><p class="product-price">₹ 130.00</p><button class="login-to-card-btn" fdprocessedid="5c6aj">Login to Cart</button></div><div class="product-card"><img alt="Bread Roll" src="./honore-project_files/bread1.png" style="cursor: pointer;"><div class="product-category">Rolls</div><h4>Bread Roll</h4><p class="product-price">₹ 110.00</p><button class="login-to-card-btn" fdprocessedid="gt4n8k">Login to Cart</button></div><div class="product-card"><img alt="Sweet Bread Bun" src="./honore-project_files/bread2.png" style="cursor: pointer;"><div class="product-category">Buns</div><h4>Sweet Bread Bun</h4><p class="product-price">₹ 50.00</p><button class="login-to-card-btn" fdprocessedid="mv49u8">Login to Cart</button></div><div class="product-card"><img alt="Cherry Bread" src="./honore-project_files/bread3.png" style="cursor: pointer;"><div class="product-category">Sweet</div><h4>Cherry Bread</h4><p class="product-price">₹ 100.00</p><button class="login-to-card-btn" fdprocessedid="qgry2">Login to Cart</button></div><div class="product-card"><img alt="Aloo Palya Bun" src="./honore-project_files/bread4.png" style="cursor: pointer;"><div class="product-category">Buns</div><h4>Aloo Palya Bun</h4><p class="product-price">₹ 80.00</p><button class="login-to-card-btn" fdprocessedid="66wgce">Login to Cart</button></div><div class="product-card"><img alt="Wheat Masala Bun" src="./honore-project_files/bread5.png" style="cursor: pointer;"><div class="product-category">Buns</div><h4>Wheat Masala Bun</h4><p class="product-price">₹ 150.00</p><button class="login-to-card-btn" fdprocessedid="d8zz6zd">Login to Cart</button></div><div class="product-card"><img alt="Pizza Buns" src="./honore-project_files/bread6.png" style="cursor: pointer;"><div class="product-category">Buns</div><h4>Pizza Buns</h4><p class="product-price">₹ 160.00</p><button class="login-to-card-btn" fdprocessedid="a9htz">Login to Cart</button></div><div class="product-card"><img alt="Thengal Bun" src="./honore-project_files/bread7.png" style="cursor: pointer;"><div class="product-category">Buns</div><h4>Thengal Bun</h4><p class="product-price">₹ 130.00</p><button class="login-to-card-btn" fdprocessedid="oxocgj">Login to Cart</button></div><div class="product-card"><img alt="Butter Bun" src="./honore-project_files/bread8.png" style="cursor: pointer;"><div class="product-category">Buns</div><h4>Butter Bun</h4><p class="product-price">₹ 90.00</p><button class="login-to-card-btn" fdprocessedid="ik1rx">Login to Cart</button></div><div class="product-card"><img alt="Cinnamon Bun" src="./honore-project_files/bread9.png" style="cursor: pointer;"><div class="product-category">Buns</div><h4>Cinnamon Bun</h4><p class="product-price">₹ 60.00</p><button class="login-to-card-btn" fdprocessedid="u6io8a">Login to Cart</button></div><div class="product-card"><img alt="Red Bean Bread" src="./honore-project_files/bread10.png" style="cursor: pointer;"><div class="product-category">Sweet</div><h4>Red Bean Bread</h4><p class="product-price">₹ 130.00</p><button class="login-to-card-btn" fdprocessedid="lrr9w8">Login to Cart</button></div><div class="product-card"><img alt="Vanilla Bread" src="./honore-project_files/bread12.png" style="cursor: pointer;"><div class="product-category">Sweet</div><h4>Vanilla Bread</h4><p class="product-price">₹ 140.00</p><button class="login-to-card-btn" fdprocessedid="ac8f8x">Login to Cart</button></div><div class="product-card"><img alt="Pineapple Bread" src="./honore-project_files/bread13.png" style="cursor: pointer;"><div class="product-category">Sweet</div><h4>Pineapple Bread</h4><p class="product-price">₹ 110.00</p><button class="login-to-card-btn" fdprocessedid="tc275i">Login to Cart</button></div><div class="product-card"><img alt="Jam Bun" src="./honore-project_files/bread14.png" style="cursor: pointer;"><div class="product-category">Buns</div><h4>Jam Bun</h4><p class="product-price">₹ 60.00</p><button class="login-to-card-btn" fdprocessedid="0hafoq">Login to Cart</button></div><div class="product-card"><img alt="Chocolate Cake" src="./honore-project_files/breadImage1.jpg" style="cursor: pointer;"><div class="product-category">Cakes</div><h4>Chocolate Cake</h4><p class="product-price">₹ 450.00</p><button class="login-to-card-btn" fdprocessedid="64nmz">Login to Cart</button></div><div class="product-card"><img alt="Vanilla Cake" src="./honore-project_files/bread-home.jpg" style="cursor: pointer;"><div class="product-category">Cakes</div><h4>Vanilla Cake</h4><p class="product-price">₹ 400.00</p><button class="login-to-card-btn" fdprocessedid="bfa56">Login to Cart</button></div><div class="product-card"><img alt="Red Velvet Cake" src="./honore-project_files/bread-about.png" style="cursor: pointer;"><div class="product-category">Cakes</div><h4>Red Velvet Cake</h4><p class="product-price">₹ 500.00</p><button class="login-to-card-btn" fdprocessedid="7zq0zh">Login to Cart</button></div><div class="product-card"><img alt="Strawberry Cake" src="./honore-project_files/bread-contact.png" style="cursor: pointer;"><div class="product-category">Cakes</div><h4>Strawberry Cake</h4><p class="product-price">₹ 480.00</p><button class="login-to-card-btn" fdprocessedid="00csr8">Login to Cart</button></div><div class="product-card"><img alt="Cheesecake" src="./honore-project_files/bread-login.png" style="cursor: pointer;"><div class="product-category">Cakes</div><h4>Cheesecake</h4><p class="product-price">₹ 550.00</p><button class="login-to-card-btn" fdprocessedid="resg7">Login to Cart</button></div><div class="product-card"><img alt="Carrot Cake" src="./honore-project_files/bread1.png" style="cursor: pointer;"><div class="product-category">Cakes</div><h4>Carrot Cake</h4><p class="product-price">₹ 420.00</p><button class="login-to-card-btn" fdprocessedid="b9ok4h">Login to Cart</button></div><div class="product-card"><img alt="Lemon Cake" src="./honore-project_files/bread2.png" style="cursor: pointer;"><div class="product-category">Cakes</div><h4>Lemon Cake</h4><p class="product-price">₹ 380.00</p><button class="login-to-card-btn" fdprocessedid="ytow0f">Login to Cart</button></div><div class="product-card"><img alt="Coffee Cake" src="./honore-project_files/bread3.png" style="cursor: pointer;"><div class="product-category">Cakes</div><h4>Coffee Cake</h4><p class="product-price">₹ 400.00</p><button class="login-to-card-btn" fdprocessedid="5ty1g">Login to Cart</button></div></div></div></div></section></div><footer class="footer"><div class="footer-top"><div class="footer-column"><h5>ABOUT</h5><a href="http://localhost:5174/#">Contact Us</a><a href="http://localhost:5174/#">About Us</a><a href="http://localhost:5174/#">Careers</a><a href="http://localhost:5174/#">Press</a><a href="http://localhost:5174/#">Corporate Information</a></div><div class="footer-column"><h5>OUR BAKERY</h5><a href="http://localhost:5174/#">BakeHub</a><a href="http://localhost:5174/#">Pastries</a><a href="http://localhost:5174/#">Cakes</a><a href="http://localhost:5174/#">Custom Orders</a></div><div class="footer-column"><h5>HELP</h5><a href="http://localhost:5174/#">Payments</a><a href="http://localhost:5174/#">Shipping</a><a href="http://localhost:5174/#">Cancellation &amp; Returns</a><a href="http://localhost:5174/#">FAQ</a></div><div class="footer-column"><h5>POLICIES</h5><a href="http://localhost:5174/#">Return Policy</a><a href="http://localhost:5174/#">Terms Of Use</a><a href="http://localhost:5174/#">Privacy</a><a href="http://localhost:5174/#">Security</a></div><div class="footer-column address"><h5>REGISTERED OFFICE</h5><p>BakeHub Pvt Ltd<br>Jayanagar, Bangalore<br>Karnataka, India<br>📞 +91 6361637459<br>✉ support@bakehub.in</p></div></div><div class="footer-bottom"><div class="footer-actions"><span>Become a Partner</span><span>Gift Cards</span><span>Help Center</span></div><div class="footer-copy">© 2026 BakeHub</div><div class="footer-payments"><img alt="Visa" src="./honore-project_files/Visa_Logo.png"><img alt="PayPal" src="./honore-project_files/PayPal.svg"><img alt="UPI" src="./honore-project_files/UPI-Logo.png"></div></div></footer></div></div>
+    <script type="module" src="./honore-project_files/main.jsx"></script>
+  
+
+<span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span></body></html>
